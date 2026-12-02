@@ -9,7 +9,7 @@ description = "Watch nine sorting algorithms work, or race them side by side, in
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Wouter Haringhuizen" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["pygame>=2.5"]
 
 [project.optional-dependencies]

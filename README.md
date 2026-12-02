@@ -1,7 +1,7 @@
 # Sorting algorithm visualizer
 
 [![CI](https://github.com/wouterharinghuizen/sorting-algorithm-visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/wouterharinghuizen/sorting-algorithm-visualizer/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![pygame](https://img.shields.io/badge/pygame-2-green)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
